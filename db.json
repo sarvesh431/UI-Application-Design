@@ -1,0 +1,86 @@
+{
+  "users": [
+    {
+      "name": "sarvesh",
+      "email": "sarvesh@gmail.com",
+      "password": "sar",
+      "role": "student",
+      "id": 1
+    },
+    {
+      "name": "vani",
+      "email": "vani@gmail.com",
+      "password": "vani",
+      "role": "student",
+      "id": 2
+    },
+    {
+      "name": "nafeel",
+      "email": "nafeel@gmail.com",
+      "password": "nafeel",
+      "role": "student",
+      "id": 3
+    },
+    {
+      "name": "admin",
+      "email": "admin@gmail.com",
+      "password": "admin",
+      "role": "admin",
+      "id": 4
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "title": "python",
+      "duration": "3 weeks"
+    },
+    {
+      "title": "java",
+      "duration": "5 weeks",
+      "id": 2
+    },
+    {
+      "title": "c ++",
+      "duration": "7 weeks",
+      "id": 3
+    }
+  ],
+  "enrollments": [
+    {
+      "userid": 2,
+      "courseid": 1,
+      "id": 1
+    },
+    {
+      "userid": 2,
+      "courseid": 2,
+      "id": 2
+    },
+    {
+      "userid": 2,
+      "courseid": 3,
+      "id": 3
+    },
+    {
+      "userid": 1,
+      "courseid": 1,
+      "id": 4
+    },
+    {
+      "userid": 1,
+      "courseid": 3,
+      "id": 5
+    },
+    {
+      "userid": 3,
+      "courseid": 3,
+      "id": 7
+    },
+    {
+      "userid": 3,
+      "courseid": 2,
+      "id": 8
+    }
+  ]
+}
